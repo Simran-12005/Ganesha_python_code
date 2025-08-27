@@ -1,4 +1,4 @@
-# 🐘 Ganesh Chaturthi Special – Python Turtle Ganesha
+# ✨ Ganesh Chaturthi Special – Python Turtle Ganesha ✨
 
 On the occasion of **Ganesh Chaturthi**, I created a drawing of **Lord Ganesha using Python Turtle Graphics**.  
 This project combines **coding with creativity**, showing how simple Turtle functions can be used to make meaningful art.
